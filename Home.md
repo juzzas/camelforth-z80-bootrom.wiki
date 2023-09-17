@@ -17,10 +17,10 @@ Forth is a stack-based, concatenative programming language and environment origi
 # Simple Example
 Here's a very simple Forth program that calculates the square of 4:
 
-forth
-Copy code
+``
 : SQUARE ( n -- n^2 ) DUP * ;
 4 SQUARE .
+``
 
 In this example, 4 is pushed onto the stack, SQUARE is called (which leaves 16 on the stack), and then . prints the top of the stack, displaying 16.
 
