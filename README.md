@@ -133,6 +133,7 @@ This is a simple example of how to load an Intel HEX file into CamelForth. By de
 - Protect the Forth parameter stack a bit better, when using CALL, by setting the SP register to the end of memory before calling.
 - change HEXLOAD to use the CALL word.
 - fix annoying embedded HEXLOAD-in-a-file-not-on-first-line bug.
+- BLOCK/LOAD support using the CompactFlash module
 
 # Reference
 
